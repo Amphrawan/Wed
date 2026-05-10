@@ -1,0 +1,336 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eceeef;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: #95c7e9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+.logo img {
+    width: 80px;
+    height: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    color: yellow;
+}
+
+/* ================= HERO ================= */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+    z-index: 10;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+}
+
+/* ปุ่มหลัก */
+.shop-btn {
+    display: inline-block;
+    background: linear-gradient(135deg,#ff416c,#ff4b2b);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= PRODUCTS ================= */
+.title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* 👈 ระยะห่างปุ่ม - กับ + */
+}
+
+.qty button {
+    padding: 5px 12px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ห่างปุ่มลบออกจาก qty */
+.delete-btn {
+    margin-left: 15px;  /* 👈 เว้นระยะจากกลุ่ม qty */
+}
+
+/* ปุ่มสินค้า */
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* สั่งซื้อ */
+.buy-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* เพิ่มตะกร้า */
+.cart-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background: darkred;
+}
+
+.cart-btn:hover {
+    background: darkblue;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    margin-top: 50px;
+    padding: 40px;
+    background: #cbcdda;
+    border-radius: 10px;
+}
+
+.contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-img-box img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.contact-text {
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-text {
+        text-align: center;
+    }
+}
+
+/* ================= MAP ================= */
+.map {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.map iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ================= CART ================= */
+.cart-title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cart-container {
+    width: 80%;
+    margin: auto;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.cart-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cart-info {
+    flex: 1;
+    margin-left: 15px;
+}
+
+.qty button {
+    padding: 5px 10px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+}
+
+/* ปุ่มลบ */
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* summary */
+.cart-summary {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.checkout-btn {
+    background: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.clear-btn {
+    background: gray;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ /*การันตี*/
+.guarantee {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 70px 50px;
+    background: #bed5ed;
+    flex-wrap: wrap;
+}
+
+/* การ์ด */
+.guarantee .box {
+    background: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* hover */
+.guarantee .box:hover {
+    transform: translateY(-8px);
+}
+
+/* หัวข้อ */
+.guarantee .box h2 {
+    margin-bottom: 15px;
+    color: #007bff;
+    font-size: 22px;
+}
+
+/* ข้อความ */
+.guarantee .box p {
+    color: #666;
+    font-size: 16px;
+}
